@@ -1,0 +1,15 @@
+fastapi[all]
+uvicorn
+python-multipart
+websockets
+# better-sqlite3 equivalent in Python
+sqlalchemy
+alembic
+# ML & Audio
+faster-whisper
+sounddevice
+numpy
+# Docx & LLM
+python-docx
+requests
+pyannote.audio
